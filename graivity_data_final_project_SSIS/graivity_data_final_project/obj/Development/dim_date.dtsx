@@ -1,0 +1,58 @@
+<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="4/17/2026 1:00:00 AM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="DESKTOP-QS9MRSU"
+  DTS:CreatorName="DESKTOP-QS9MRSU\HFCS"
+  DTS:DTSID="{90A5DCCB-D838-4908-88F9-FE4987C2D1FC}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1010.2"
+  DTS:LocaleID="1033"
+  DTS:ObjectName="dim_date"
+  DTS:PackageType="5"
+  DTS:VersionBuild="4"
+  DTS:VersionGUID="{68972B02-7992-46EA-A185-3BA4719FB6F3}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\Execute SQL Task"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{09FDA5CE-9EE1-4580-9AE3-66F91AE649DE}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Execute SQL Task"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{307056A8-0AE7-4B32-8519-E9CFE2557337}"
+          SQLTask:SqlStatementSource="DECLARE @StartDate DATE = '2000-01-01'&#xA;DECLARE @EndDate   DATE = '2030-12-31'&#xA;DECLARE @Date      DATE = @StartDate&#xA;&#xA;WHILE @Date &lt;= @EndDate&#xA;BEGIN&#xA;  IF NOT EXISTS (&#xA;    SELECT 1 FROM DimDate&#xA;    WHERE DateSK = CAST(FORMAT(@Date,'yyyyMMdd') AS INT)&#xA;  )&#xA;  BEGIN&#xA;    INSERT INTO DimDate (&#xA;      DateSK, Date, Day, DaySuffix, DayOfWeek,&#xA;      DOWInMonth, DayOfYear, WeekOfYear, WeekOfMonth,&#xA;      Month, MonthName, Quarter, QuarterName,&#xA;      Year, StandardDate&#xA;    )&#xA;    VALUES (&#xA;      CAST(FORMAT(@Date,'yyyyMMdd') AS INT),&#xA;      @Date,&#xA;      DAY(@Date),&#xA;&#xA;      CASE &#xA;        WHEN DAY(@Date) IN (1,21,31) THEN 'st'&#xA;        WHEN DAY(@Date) IN (2,22) THEN 'nd'&#xA;        WHEN DAY(@Date) IN (3,23) THEN 'rd'&#xA;        ELSE 'th'&#xA;      END,&#xA;&#xA;      DATENAME(WEEKDAY, @Date),&#xA;      DATEPART(DAY,@Date),&#xA;      DATEPART(DAYOFYEAR,@Date),&#xA;      DATEPART(WEEK,@Date),&#xA;&#xA;      DATEPART(WEEK,@Date)&#xA;        - DATEPART(WEEK,DATEADD(DAY,1-DAY(@Date),@Date)) + 1,&#xA;&#xA;      MONTH(@Date),&#xA;      DATENAME(MONTH,@Date),&#xA;      DATEPART(QUARTER,@Date),&#xA;      'Q' + CAST(DATEPART(QUARTER,@Date) AS VARCHAR),&#xA;      YEAR(@Date),&#xA;      @Date&#xA;    )&#xA;  END&#xA;&#xA;  SET @Date = DATEADD(DAY, 1, @Date)&#xA;END" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph">
+        <NodeLayout
+          Size="164.8,41.6"
+          Id="Package\Execute SQL Task"
+          TopLeft="252.999988116324,188.899998933276" />
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>

@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="DATAWAHOUSE"
+  DTS:DTSID="{307056A8-0AE7-4B32-8519-E9CFE2557337}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=DESKTOP-QS9MRSU\HAGERKH;Initial Catalog=Datawarehouse_Gravity_Books;Provider=SQLNCLI11.1;Integrated Security=SSPI;Auto Translate=False;Application Name=SSIS-graivity_data_final_project-{307056A8-0AE7-4B32-8519-E9CFE2557337}DESKTOP-QS9MRSU\HAGERKH.Datawarehouse_Gravity_Books;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

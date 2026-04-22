@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HFCS\\source\\repos\\gravity_books_final_analysis\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0DF82C5D-2E1A-707C-5FC2-FF12759988DC}|gravity_books_final_analysis\\gravity_books_final_analysis.dwproj|C:\\Users\\HFCS\\source\\repos\\gravity_books_final_analysis\\gravity_books_final_analysis\\Dim Date.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{0DF82C5D-2E1A-707C-5FC2-FF12759988DC}|gravity_books_final_analysis\\gravity_books_final_analysis.dwproj|solutionrelative:gravity_books_final_analysis\\Dim Date.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DF82C5D-2E1A-707C-5FC2-FF12759988DC}|gravity_books_final_analysis\\gravity_books_final_analysis.dwproj|C:\\Users\\HFCS\\source\\repos\\gravity_books_final_analysis\\gravity_books_final_analysis\\Datawarehouse Gravity Books cube1.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{0DF82C5D-2E1A-707C-5FC2-FF12759988DC}|gravity_books_final_analysis\\gravity_books_final_analysis.dwproj|solutionrelative:gravity_books_final_analysis\\Datawarehouse Gravity Books cube1.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DF82C5D-2E1A-707C-5FC2-FF12759988DC}|gravity_books_final_analysis\\gravity_books_final_analysis.dwproj|C:\\Users\\HFCS\\source\\repos\\gravity_books_final_analysis\\gravity_books_final_analysis\\Datawarehouse Gravity Books 1.dsv||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{0DF82C5D-2E1A-707C-5FC2-FF12759988DC}|gravity_books_final_analysis\\gravity_books_final_analysis.dwproj|solutionrelative:gravity_books_final_analysis\\Datawarehouse Gravity Books 1.dsv||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DF82C5D-2E1A-707C-5FC2-FF12759988DC}|gravity_books_final_analysis\\gravity_books_final_analysis.dwproj|C:\\Users\\HFCS\\source\\repos\\gravity_books_final_analysis\\gravity_books_final_analysis\\Dim Customer.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{0DF82C5D-2E1A-707C-5FC2-FF12759988DC}|gravity_books_final_analysis\\gravity_books_final_analysis.dwproj|solutionrelative:gravity_books_final_analysis\\Dim Customer.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dim Customer.dim [Design]",
+              "DocumentMoniker": "C:\\Users\\HFCS\\source\\repos\\gravity_books_final_analysis\\gravity_books_final_analysis\\Dim Customer.dim",
+              "RelativeDocumentMoniker": "gravity_books_final_analysis\\Dim Customer.dim",
+              "ToolTip": "C:\\Users\\HFCS\\source\\repos\\gravity_books_final_analysis\\gravity_books_final_analysis\\Dim Customer.dim [Design]",
+              "RelativeToolTip": "gravity_books_final_analysis\\Dim Customer.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-21T10:41:25.434Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Datawarehouse Gravity Books 1.dsv [Design]",
+              "DocumentMoniker": "C:\\Users\\HFCS\\source\\repos\\gravity_books_final_analysis\\gravity_books_final_analysis\\Datawarehouse Gravity Books 1.dsv",
+              "RelativeDocumentMoniker": "gravity_books_final_analysis\\Datawarehouse Gravity Books 1.dsv",
+              "ToolTip": "C:\\Users\\HFCS\\source\\repos\\gravity_books_final_analysis\\gravity_books_final_analysis\\Datawarehouse Gravity Books 1.dsv [Design]*",
+              "RelativeToolTip": "gravity_books_final_analysis\\Datawarehouse Gravity Books 1.dsv [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-21T12:06:20.725Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dim Date.dim [Design]",
+              "DocumentMoniker": "C:\\Users\\HFCS\\source\\repos\\gravity_books_final_analysis\\gravity_books_final_analysis\\Dim Date.dim",
+              "RelativeDocumentMoniker": "gravity_books_final_analysis\\Dim Date.dim",
+              "ToolTip": "C:\\Users\\HFCS\\source\\repos\\gravity_books_final_analysis\\gravity_books_final_analysis\\Dim Date.dim [Design]",
+              "RelativeToolTip": "gravity_books_final_analysis\\Dim Date.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-21T12:05:26.747Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Datawarehouse Gravity Books cube1.cube [Design]",
+              "DocumentMoniker": "C:\\Users\\HFCS\\source\\repos\\gravity_books_final_analysis\\gravity_books_final_analysis\\Datawarehouse Gravity Books cube1.cube",
+              "RelativeDocumentMoniker": "gravity_books_final_analysis\\Datawarehouse Gravity Books cube1.cube",
+              "ToolTip": "C:\\Users\\HFCS\\source\\repos\\gravity_books_final_analysis\\gravity_books_final_analysis\\Datawarehouse Gravity Books cube1.cube [Design]",
+              "RelativeToolTip": "gravity_books_final_analysis\\Datawarehouse Gravity Books cube1.cube [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-21T11:02:51.828Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
